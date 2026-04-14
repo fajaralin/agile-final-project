@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background-color: #f6f8fa; margin: 0; padding: 20px; }
+        .board { display: flex; gap: 15px; overflow-x: auto; padding-bottom: 20px; }
+        .column { background-color: #ebedef; border-radius: 6px; width: 300px; min-height: 500px; display: flex; flex-direction: column; }
+        .column-header { padding: 10px 15px; font-weight: 600; display: flex; justify-content: space-between; align-items: center; }
+        .card { background: white; border: 1px solid #d1d5da; border-radius: 6px; padding: 12px; margin: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .card-title { font-size: 14px; font-weight: 600; margin-bottom: 8px; color: #0366d6; }
+        .label { font-size: 10px; padding: 2px 8px; border-radius: 10px; font-weight: 600; color: white; display: inline-block; margin-right: 5px; }
+        .label-techdebt { background-color: #d73a4a; }
+        .label-enhancement { background-color: #a2eeef; color: #333; }
+    </style>
+</head>
+<body>
+    <h2>GitHub Project Board - Task 5 (Labels)</h2>
+    <div class="board">
+        <div class="column"><div class="column-header">Ice Box <span>0</span></div></div>
+        <div class="column">
+            <div class="column-header">Product Backlog <span>6</span></div>
+            <div class="card">
+                <div class="card-title">Setting up the development environment</div>
+                <div class="label label-techdebt">Technical Debt</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Create an account in the service</div>
+                <div class="label label-enhancement">Enhancement</div>
+            </div>
+            <div class="card"><div class="card-title">Read an account from the service</div><div class="label label-enhancement">Enhancement</div></div>
+            <div class="card"><div class="card-title">Update an account in the service</div><div class="label label-enhancement">Enhancement</div></div>
+            <div class="card"><div class="card-title">Delete an account from the service</div><div class="label label-enhancement">Enhancement</div></div>
+            <div class="card"><div class="card-title">List all accounts in the service</div><div class="label label-enhancement">Enhancement</div></div>
+        </div>
+        <div class="column"><div class="column-header">Sprint Backlog <span>0</span></div></div>
+    </div>
+</body>
+</html>

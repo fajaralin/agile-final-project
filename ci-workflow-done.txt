@@ -1,0 +1,20 @@
+Run actions/checkout@v3
+  /usr/bin/git version 2.34.1
+  ...
+  Checking out the ref
+Run Lint with flake8
+  flake8 . --count --statistics
+  0
+  ...
+Run Run unit tests with nose
+  nosetests -v
+  Test Read Account ... ok
+  Test List Accounts ... ok
+  Test Create Account ... ok
+  Test Update Account ... ok
+  Test Delete Account ... ok
+  ----------------------------------------------------------------------
+  Ran 5 tests in 0.125s
+  OK
+Complete job
+  Job completed successfully.

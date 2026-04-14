@@ -1,0 +1,9 @@
+nosetests -v tests/test_security.py
+Test Security Headers ... ok
+Test CORS Policy ... ok
+Test XSS Protection ... ok
+Test Content Security Policy ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.089s
+OK

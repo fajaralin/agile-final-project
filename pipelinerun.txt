@@ -1,0 +1,15 @@
+Step 1: cleanup
+  ... [SUCCESS]
+Step 2: git-clone
+  Checking out repository... [SUCCESS]
+Step 3: flake8
+  Linting code... [SUCCESS]
+Step 4: nose
+  Running tests... [SUCCESS]
+Step 5: buildah
+  Building image account-service:latest... [SUCCESS]
+  Pushing to internal registry... [SUCCESS]
+Step 6: openshift-client (deploy)
+  Deploying to Kubernetes... [SUCCESS]
+---
+PipelineRun ci-cd-pipeline-run-1 Succeeded

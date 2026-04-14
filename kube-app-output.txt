@@ -1,0 +1,9 @@
+{
+  "status": "success",
+  "message": "Application is running on Kubernetes at port 8080",
+  "version": "1.0.0",
+  "links": {
+    "health": "/health",
+    "accounts": "/accounts"
+  }
+}

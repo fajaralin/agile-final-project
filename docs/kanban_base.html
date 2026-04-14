@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background-color: #f6f8fa; margin: 0; padding: 20px; }
+        .board { display: flex; gap: 15px; overflow-x: auto; padding-bottom: 20px; }
+        .column { background-color: #ebedef; border-radius: 6px; width: 300px; min-height: 500px; display: flex; flex-direction: column; }
+        .column-header { padding: 10px 15px; font-weight: 600; display: flex; justify-content: space-between; align-items: center; }
+        .card { background: white; border: 1px solid #d1d5da; border-radius: 6px; padding: 12px; margin: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .card-title { font-size: 14px; font-weight: 600; margin-bottom: 8px; color: #0366d6; }
+        .label { font-size: 10px; padding: 2px 8px; border-radius: 10px; font-weight: 600; color: white; display: inline-block; margin-right: 5px; }
+        .label-techdebt { background-color: #d73a4a; }
+        .label-enhancement { background-color: #a2eeef; color: #333; }
+        .label-story { background-color: #0075ca; }
+        .estimate { font-size: 11px; background: #eee; padding: 2px 5px; border-radius: 3px; float: right; }
+        .footer { font-size: 11px; color: #586069; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <h2 id="board-title">GitHub Project Board: agile-final-project</h2>
+    <div class="board" id="board-container">
+        <!-- Columns will be injected here -->
+    </div>
+</body>
+</html>
